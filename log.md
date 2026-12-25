@@ -1,0 +1,15 @@
+# PC-12291 research and audit log
+
+## 25 December 2026
+
+**Selection.** The problem is explicitly posed in [Appendix B of Royle and Sokal](https://arxiv.org/pdf/1307.1721#page=59). The authors report a numerical check for binary trees through height 12 and a qualitative accumulation theorem. A height-dependent bound valid simultaneously at all branching factors would quantify the possible exceptions. The recursive structure makes a certificate practical far beyond direct root computation. The search for work on general leaf-joined trees led to [Bencs, Huijben and Regts](https://doi.org/10.37236/11204). Their family differs from the one here. No earlier Physics Commons solution of this specific problem was located in the catalog and issue search.
+
+**Development.** Direct iteration at sampled angles showed large excursions near the boundary, even at modest heights. A uniform small disk centered at the fixed point is unsuitable. We instead track two slits by transporting the linear dependence on the circle parameter together with each iterate. For large branching factors we interpolate in their reciprocal, including its limit zero. Independently, the three values omitted by the critical orbit lead to a modular covering estimate. Taking two more steps past a putative root improves the large-branching bound. Using the first correction coefficient of the lift sharpens the height term. The two arguments together suggest spending most of the computational effort on the smallest branching factors.
+
+**Checks and revisions.**
+
+1. Derived the terminal recursion from prescribed colors and checked the argument-principle induction, including possible simultaneous zeros. Checked the circle itself by the unit property. Verified the hypotheses of Corollary B.5(a), the normalization of the covering and its two transformations. Restricted the three omissions to the punctured parameter disk. The first crude logarithm calculation with $22/7$ and $3.46$ gave an upper bound just above 2.46 at $r=2$. Used 2.47 and rechecked the four rational comparisons.
+2. Checked the variation in $1/r$ and the truncations for both series. Separated pointwise exploratory sampling from a closed cover and included the denominator slit in the proof. Matched the two signs to the two arcs and the reported heights to the final executable. Increased the four smaller-height cutoffs to reach the common absolute error target. The greatest degree checked by direct root finding in the motivating paper does not enter the proof.
+3. Full review of the revised statements and comparisons with the cited sources. Checked the lift, coefficient orders, both real-variable inequalities, branch and endpoint cases, affine residual, error allowances and bisection. Reproduced the final cover in [the recorded output](output.txt). No further finding. These checks are internal. There is no official machine checker for this problem.
+
+The [overview](README.md) distinguishes the two unconditional analytic conclusions from the bounds that also use the finite calculation. No conclusion that all heights satisfy the strict conjecture is drawn.
